@@ -134,15 +134,6 @@ One transport-level patch: Claude Desktop rejects tools whose schemas declare JS
 - `miro_comment_threads_app` fetches one page (default 50 threads) and reports the board's total when it is larger, rather than paginating
 - HTTP mode binds to `0.0.0.0` without DNS-rebinding protection (SDK warns at startup) — fine for local pilot; add `allowedHosts` config for any non-local deployment
 
-## Next
-
-Per beads `miro-mcp-server-n4o` (host validation) and `miro-mcp-server-8c3` (4-tool expansion, closed):
-
-1. Exercise the other 5 supported hosts (Claude.ai HTTP, VS Code, Goose, Postman, MCPJam) — see how rendering degrades or differs
-2. Screenshot artifacts for Kosta / Jeff Chow conversation prop
-3. Document the pattern + lessons learned in `rules/mcp-server-patterns.md`
-4. Optional: pagination for large-board tools, more sophisticated graph layout for `connectors` (force-directed beats raw coordinate-normalization once node count grows)
-
 ## Related projects
 
 | Repo | What it does | Runtime |
