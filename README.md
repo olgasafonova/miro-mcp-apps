@@ -6,8 +6,6 @@ Host validation for the rendering path landed in Claude Desktop 24-05-2026 (boar
 
 Sibling to the Go [`miro-mcp-server`](https://github.com/olgasafonova/miro-mcp-server) (92 CRUD tools, agent-driven) and to [`miro-cli`](https://github.com/olgasafonova/miro-cli) (shell-driven, with a local SQLite mirror for offline search). All three sit on the same Miro REST API surface, share the same `MIRO_ACCESS_TOKEN`, and can run side-by-side — pick the runtime that fits the moment. This repo is the **visual** one: tools render UI inline in the chat instead of streaming JSON.
 
-This is the n4o pilot from `claude-code-config-n4o`. See bead for strategic context (Jeff Chow / Kosta Bolgov conversation, "thin use-case packaging + discoverability" gap).
-
 ## Why TypeScript
 
 [MCP Apps](https://github.com/modelcontextprotocol/ext-apps) (SEP-1865) is a TypeScript-first extension. The official SDK (`@modelcontextprotocol/ext-apps`) and four Anthropic-shipped Agent Skills only target TS. The Go SDK (v1.6.1) has no MCP Apps helpers. Implementing the wire format manually in Go is mechanically possible but throws away the official tooling. This pilot uses TS where the standard is mature, and lets the Go server keep doing what it's good at.
